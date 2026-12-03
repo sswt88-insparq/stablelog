@@ -109,7 +109,7 @@ Password-protected PDFs cannot be stored; the app says so when you choose one.
 - **A receipt for a bill split across several horses** is filed as a document under one horse. The entries on the other horses still carry its photo.
 - **Currency.** A cost is entered in your device's currency and keeps it; totals in more than one currency say so.
 - **English only** for now.
-- **iPad** uses the same layout as iPhone, in one window: no Split View or second StableLog window.
+- **iPad** uses the same layout as iPhone, in one window: there is no second StableLog window.
 - **Very large backups** (over 4 GB) cannot be written.
 - StableLog keeps records. It does not give veterinary, medical or legal advice, it suggests no schedules, and its reports are your own records, not certificates.
 
