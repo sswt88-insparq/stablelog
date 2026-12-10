@@ -1,10 +1,12 @@
 ---
-title: StableLog
+title: Horse Binder
 ---
 
-# StableLog
+# Horse Binder
 
 Horse records, care history and paperwork, kept on your iPhone or iPad.
+
+Horse Binder was called StableLog until version 1.0.1.
 
 - [Support](support)
 - [Privacy policy](privacy)
